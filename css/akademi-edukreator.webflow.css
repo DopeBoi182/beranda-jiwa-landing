@@ -40,6 +40,7 @@
 }
 
 .hero-container {
+  padding-top: 6vh;
   flex-direction: column;
   width: 100%;
   max-width: 940px;
@@ -2705,7 +2706,6 @@
   padding: 30px 25px;
   width: 100%;
   max-width: 350px;
-  margin-top:35px;
   height:180px;
 }
 
@@ -3094,6 +3094,7 @@
   padding: 100px 30px;
   position: relative;
   overflow: hidden;
+  border-bottom: 1px solid #e4ebf3;
 }
 
 .topics-heading {
@@ -3197,10 +3198,16 @@
 
 /* Graduation Section */
 .graduation-section {
-  background-color: #fff4f4;
+  background-color: #fef5f5;
+  background-image: url('../images/home-1.png');
+  background-position: 50% 23%;
+  background-repeat: repeat-y;
+  background-size: cover;
+  background-attachment: scroll;
   padding: 100px 30px;
   position: relative;
   overflow: hidden;
+  border-bottom: 1px solid #e4ebf3;
 }
 
 .graduation-heading {
@@ -3226,9 +3233,9 @@
 .graduation-location {
   text-align: center;
   font-family: Inter, sans-serif;
-  font-size: 16px;
-  font-weight: 400;
-  color: #555;
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
   margin: 0 0 60px 0;
 }
 
@@ -3483,7 +3490,7 @@
 
 .contact-content {
   position: absolute;
-  top: 50%;
+  top: 30%;
   left: 50%;
   transform: translate(-50%, -50%);
   text-align: left;
@@ -3491,11 +3498,14 @@
 }
 
 .contact-heading {
+  text-align: center;
   font-family: Inter, sans-serif;
-  font-size: 36px;
-  font-weight: 700;
+  font-size: 42px;
+  font-weight: 800;
   color: #000;
-  margin-bottom: 30px;
+  margin-bottom: 15px;
+  position: relative;
+  z-index: 2;
 }
 
 .contact-details {

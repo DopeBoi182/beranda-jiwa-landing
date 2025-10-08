@@ -9,6 +9,7 @@
   <link href="css/normalize.css" rel="stylesheet" type="text/css">
   <link href="css/webflow.css" rel="stylesheet" type="text/css">
   <link href="css/akademi-edukreator.webflow.css" rel="stylesheet" type="text/css">
+  <link href="css/custom.css" rel="stylesheet" type="text/css">
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin="anonymous">
   <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js" type="text/javascript"></script>
@@ -22,17 +23,30 @@
     <div class="container-8 w-container">
       <div class="nav-container">
         <div class="navbar-wrapper">
-          <!-- <a href="index.html" aria-current="page" class="navbar-brand w-nav-brand w--current"><img src="images/image_2022-08-11_230106400.png" loading="lazy" width="120" sizes="(max-width: 479px) 90vw, 120px" alt="Home Logo" srcset="images/image_2022-08-11_230106400-p-500.png 500w, images/image_2022-08-11_230106400.png 982w"></a> -->
-          <nav role="navigation" class="nav-menu-wrapper w-nav-menu">
+          <!-- Top Left Logos -->
+          <div class="navbar-left-logos">
+            <img src="images/berandajiwa/logo-senyawa.png" alt="Senyawa Logo" class="navbar-logo-senyawa" style="height: 28px;">
+            <img src="images/berandajiwa/logo-yt.png" alt="YouTube Logo" class="navbar-logo-yt" style="height: 20px;">
+          </div>
+
+          <!-- <nav role="navigation" class="nav-menu-wrapper w-nav-menu">
             <ul role="list" class="nav-menu-two w-list-unstyled">
               <li class="list-item">
                 <div class="nav-divider"></div>
               </li>
               <li class="mobile-margin-top-10">
-                <!-- <a href="https://docs.google.com/forms/d/e/1FAIpQLSezxJ43O179pO2ODSNILNxsazu0PmMJ-uGhoZ7GImki8OZQSw/viewform?usp=sf_link" target="_blank" class="button_daftar w-button"></a> -->
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLSezxJ43O179pO2ODSNILNxsazu0PmMJ-uGhoZ7GImki8OZQSw/viewform?usp=sf_link" target="_blank" class="button_daftar w-button">Daftar Sekarang</a>
               </li>
             </ul>
-          </nav>
+          </nav> -->
+
+          <!-- Top Right Logo -->
+          <div class="navbar-right-logo">
+            <a href="index.html" aria-current="page">
+              <img src="images/berandajiwa/logo-berandajiwa.png" alt="Beranda Jiwa Logo" class="navbar-logo-beranda">
+            </a>
+          </div>
+
           <div class="menu-button w-nav-button">
             <div class="w-icon-nav-menu"></div>
           </div>
@@ -45,11 +59,10 @@
       <div class="div-block"><img src="images/berandajiwa/logo-berandajiwa.png" loading="lazy" width="260" sizes="(max-width: 479px) 100vw, 260px" alt="" srcset="images/berandajiwa/logo-berandajiwa.png 500w, images/main-logo.png 982w"></div>
       <div class="hero-wrapper-two">
         <!-- <h1 class="heading">Ayo belajar mengembangkan video edukasi kamu!</h1> -->
-        <p class="margin-bottom-24px" style="color:#333;">Empower doctors as trusted digital educators by provide tools, training, and 
-a community for doctors to create health content that informs and inspires</p>
+        <p class="margin-bottom-24px" style="color:#333;">Empower <strong>mental health practitioners</strong> as trusted digital educators by provide tools, training, and a community for <strong>them</strong> to create health content that informs and inspires</p>
       </div>
       <div class="wrapper">
-        <a href="#" target="_blank" class="button_daftar w-button">Daftar</a>
+        <a href="#" target="_blank" class="button_daftar w-button">Daftar Sekarang</a>
       </div>
       <div class="div-block-2">
         <!-- <div class="text-block">DIDUKUNG OLEH:</div> -->
@@ -65,8 +78,7 @@ a community for doctors to create health content that informs and inspires</p>
   <section class="selection-criteria">
     <div class="container">
       <h2 class="selection-heading">
-        Selecting <strong>psychologist</strong> with potential to<br>
-        become <strong>impactful content creators</strong>
+        Cultivating the <strong>next generation of mental health advocates.</strong>
       </h2>
       
       <div class="criteria-grid">
@@ -76,7 +88,7 @@ a community for doctors to create health content that informs and inspires</p>
             <div class="criteria-icon">
               <img src="images/berandajiwa/icons/stethoscope.png" alt="Stethoscope Icon" width="60" height="60">
             </div>
-            <h3 class="criteria-title"><strong>Licensed</strong> mental<br>health professional</h3>
+            <h3 class="criteria-title">Interest in<strong>Content Creation</strong> </h3>
           </div>
 
           <div class="criteria-item criteria-top-center">
@@ -91,7 +103,7 @@ a community for doctors to create health content that informs and inspires</p>
             <div class="criteria-icon">
               <img src="images/berandajiwa/icons/evidence.png" alt="Evidence Icon" width="60" height="60">
             </div>
-            <h3 class="criteria-title">Commitment to <strong>evidence-based<br>communication</strong></h3>
+            <h3 class="criteria-title">Commitment to <strong><br>evidence-based communication</strong></h3>
           </div>
         </div>
 
@@ -114,17 +126,22 @@ a community for doctors to create health content that informs and inspires</p>
         </div>
       </div>
 
+      <!-- Daftar Button -->
+      <div class="section-cta">
+        <a href="#" target="_blank" class="button_daftar w-button">Daftar Sekarang</a>
+      </div>
+
       <!-- Logos and Decorative Characters -->
       <!-- Top Left Logos -->
-      <div class="top-left-logos">
+      <!-- <div class="top-left-logos">
         <img src="images/berandajiwa/logo-senyawa.png" alt="Senyawa Logo" class="logo-senyawa">
         <img src="images/berandajiwa/logo-yt.png" alt="YouTube Logo" class="logo-yt">
       </div>
-      
+       -->
       <!-- Top Right Logo -->
-      <div class="top-right-logo">
+      <!-- <div class="top-right-logo">
         <img src="images/berandajiwa/logo-berandajiwa.png" alt="Beranda Jiwa Logo" class="logo-beranda">
-      </div>
+      </div> -->
       
       <!-- Bottom Left Character -->
       <div class="deco-char deco-left">
@@ -154,9 +171,6 @@ a community for doctors to create health content that informs and inspires</p>
 
           </div>
           <h3 class="class-title">Personalized strategic<br>sessions on YouTube</h3>
-          <div class="class-description">
-            <p>Empowering doctors with practical skills to create engaging content on YouTube</p>
-          </div>
         </div>
 
         <!-- Column 2 -->
@@ -166,9 +180,6 @@ a community for doctors to create health content that informs and inspires</p>
 
           </div>
           <h3 class="class-title">Encourage Ethical & Evidence-Based<br>Digital Storytelling</h3>
-          <div class="class-description">
-            <p>Creating responsible, easy to understand, and accurate content delivered with empathy</p>
-          </div>
         </div>
 
         <!-- Column 3 -->
@@ -178,23 +189,48 @@ a community for doctors to create health content that informs and inspires</p>
 
           </div>
           <h3 class="class-title">Actionable Analytics and<br>Continuous Optimization</h3>
+        </div>
+      </div>
+
+      <div class="classes-grid">
+        <!-- Column 1 -->
+        <div class="class-item">
+          <div class="class-description">
+            <p>Empowering <strong>mental health practitioners</strong> with practical skills to create</p>
+          </div>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="class-item">
+          <div class="class-description">
+            <p>Creating responsible, easy to understand, and accurate content delivered with empathy</p>
+          </div>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="class-item">
           <div class="class-description">
             <p>Expert guidance on analytics with real-time feedback to help doctors grow on YouTube</p>
           </div>
         </div>
       </div>
 
+      <!-- Daftar Button -->
+      <div class="section-cta">
+        <a href="#" target="_blank" class="button_daftar w-button">Daftar Sekarang</a>
+      </div>
+
       <!-- Logos -->
       <!-- Top Left Logos -->
-      <div class="top-left-logos">
+      <!-- <div class="top-left-logos">
         <img src="images/berandajiwa/logo-senyawa.png" alt="Senyawa Logo" class="logo-senyawa">
         <img src="images/berandajiwa/logo-yt.png" alt="YouTube Logo" class="logo-yt">
-      </div>
+      </div> -->
       
       <!-- Top Right Logo -->
-      <div class="top-right-logo">
+      <!-- <div class="top-right-logo">
         <img src="images/berandajiwa/logo-berandajiwa.png" alt="Beranda Jiwa Logo" class="logo-beranda">
-      </div>
+      </div> -->
     </div>
   </section>
 
@@ -228,7 +264,7 @@ a community for doctors to create health content that informs and inspires</p>
             <img src="images/berandajiwa/icons/story-telling.png" alt="1st Online Class" width="40" height="40">
           </div>
           <h3 class="timeline-step-title">1st Online Class</h3>
-          <p class="timeline-step-date">23 Oct</p>
+          <p class="timeline-step-date">25 Oct</p>
         </div>
 
         <!-- Timeline Item 4 -->
@@ -237,7 +273,7 @@ a community for doctors to create health content that informs and inspires</p>
             <img src="images/berandajiwa/icons/online-learning.png" alt="2nd Online Class" width="40" height="40">
           </div>
           <h3 class="timeline-step-title">2nd Online Class</h3>
-          <p class="timeline-step-date">30 Oct</p>
+          <p class="timeline-step-date">1 Nov</p>
         </div>
 
         <!-- Timeline Item 5 -->
@@ -246,19 +282,24 @@ a community for doctors to create health content that informs and inspires</p>
             <img src="images/berandajiwa/icons/congratulation.png" alt="Graduation" width="40" height="40">
           </div>
           <h3 class="timeline-step-title">Graduation</h3>
-          <p class="timeline-step-date">11 Nov</p>
+          <p class="timeline-step-date">12 Nov</p>
         </div>
       </div>
 
+      <!-- Daftar Button -->
+      <div class="section-cta">
+        <a href="#" target="_blank" class="button_daftar w-button">Daftar Sekarang</a>
+      </div>
+
       <!-- Logos -->
-      <div class="top-left-logos">
+      <!-- <div class="top-left-logos">
         <img src="images/berandajiwa/logo-senyawa.png" alt="Senyawa Logo" class="logo-senyawa">
         <img src="images/berandajiwa/logo-yt.png" alt="YouTube Logo" class="logo-yt">
       </div>
       
       <div class="top-right-logo">
         <img src="images/berandajiwa/logo-berandajiwa.png" alt="Beranda Jiwa Logo" class="logo-beranda">
-      </div>
+      </div> -->
 
       <!-- Decorative Characters -->
       <div class="timeline-deco timeline-deco-left">
@@ -324,24 +365,25 @@ a community for doctors to create health content that informs and inspires</p>
           </div>
         </div>
       </div>
-
-      <!-- Logos -->
-      <div class="top-left-logos">
+    </div>
+          <!-- Logos -->
+      <!-- Top Left Logos -->
+      <!-- <div class="top-left-logos">
         <img src="images/berandajiwa/logo-senyawa.png" alt="Senyawa Logo" class="logo-senyawa">
         <img src="images/berandajiwa/logo-yt.png" alt="YouTube Logo" class="logo-yt">
-      </div>
+      </div> -->
       
-      <div class="top-right-logo">
+      <!-- Top Right Logo -->
+      <!-- <div class="top-right-logo">
         <img src="images/berandajiwa/logo-berandajiwa.png" alt="Beranda Jiwa Logo" class="logo-beranda">
-      </div>
-    </div>
+      </div> -->
   </section>
 
   <!-- Graduation Section -->
   <section class="graduation-section">
     <div class="container">
       <h2 class="graduation-heading">Graduation</h2>
-      <p class="graduation-date">11 November 2025</p>
+      <p class="graduation-date">12 November 2025</p>
       <p class="graduation-location"><span class="location-icon">📍</span> Google Indonesia Office</p>
 
       <div class="graduation-features">
@@ -385,51 +427,17 @@ a community for doctors to create health content that informs and inspires</p>
         </div>
       </div>
 
-      <!-- Logos -->
-      <div class="top-left-logos">
-        <img src="images/berandajiwa/logo-senyawa.png" alt="Senyawa Logo" class="logo-senyawa">
-        <img src="images/berandajiwa/logo-yt.png" alt="YouTube Logo" class="logo-yt">
-      </div>
-      
-      <div class="top-right-logo">
-        <img src="images/berandajiwa/logo-berandajiwa.png" alt="Beranda Jiwa Logo" class="logo-beranda">
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact Information Section -->
-  <section class="contact-info">
-    <div class="container">
-      <!-- Logos -->
-      <div class="top-left-logos">
-        <img src="images/berandajiwa/logo-senyawa.png" alt="Senyawa Logo" class="logo-senyawa">
-        <img src="images/berandajiwa/logo-yt.png" alt="YouTube Logo" class="logo-yt">
-      </div>
-      
-      <div class="top-right-logo">
-        <img src="images/berandajiwa/logo-berandajiwa.png" alt="Beranda Jiwa Logo" class="logo-beranda">
-      </div>
-
       <!-- Contact Content -->
-      <div class="contact-content">
-        <h2 class="contact-heading">For more information</h2>
-
+        <h2 class="contact-heading" style="margin-top:10vh">For more information</h2>
         <div class="contact-details">
           <div class="contact-item">
             <svg class="contact-icon-inline" width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
               <rect x="4" y="8" width="24" height="16" rx="2" stroke="#000" stroke-width="2" fill="none"/>
               <path d="M4 10 L16 18 L28 10" stroke="#000" stroke-width="2" fill="none"/>
             </svg>
-            <a href="mailto:neli@senyawa.plus" class="contact-link">neli@senyawa.plus</a>
+            <a href="mailto:creators@senyawa.plus" class="contact-link">creators@senyawa.plus</a>
           </div>
 
-          <div class="contact-item">
-            <svg class="contact-icon-inline" width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M10 8 Q8 8 8 10 L8 22 Q8 24 10 24 L22 24 Q24 24 24 22 L24 10 Q24 10 22 8 L10 8 Z" stroke="#000" stroke-width="2" fill="none"/>
-              <path d="M12 14 L20 14 M12 18 L18 18" stroke="#000" stroke-width="2"/>
-            </svg>
-            <a href="tel:08118331999" class="contact-link">0811-8331-999 (Neli)</a>
-          </div>
         </div>
       </div>
 
@@ -437,6 +445,16 @@ a community for doctors to create health content that informs and inspires</p>
       <div class="copyright">
         <p>Copyright by Senyawa+</p>
       </div>
+
+      <!-- Logos -->
+      <!-- <div class="top-left-logos">
+        <img src="images/berandajiwa/logo-senyawa.png" alt="Senyawa Logo" class="logo-senyawa">
+        <img src="images/berandajiwa/logo-yt.png" alt="YouTube Logo" class="logo-yt">
+      </div>
+      
+      <div class="top-right-logo">
+        <img src="images/berandajiwa/logo-berandajiwa.png" alt="Beranda Jiwa Logo" class="logo-beranda">
+      </div> -->
 
       <!-- Decorative Characters -->
       <div class="contact-deco contact-deco-right">
@@ -446,6 +464,35 @@ a community for doctors to create health content that informs and inspires</p>
       </div>
     </div>
   </section>
+
+  <!-- Contact Information Section -->
+  <!-- <section class="contact-info">
+    <div class="container">
+      <div class="contact-content">
+        <h2 class="contact-heading">For more information</h2>
+        <div class="contact-details">
+          <div class="contact-item">
+            <svg class="contact-icon-inline" width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="8" width="24" height="16" rx="2" stroke="#000" stroke-width="2" fill="none"/>
+              <path d="M4 10 L16 18 L28 10" stroke="#000" stroke-width="2" fill="none"/>
+            </svg>
+            <a href="mailto:creators@senyawa.plus" class="contact-link">creators@senyawa.plus</a>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="copyright">
+        <p>Copyright by Senyawa+</p>
+      </div>
+
+      <div class="contact-deco contact-deco-right">
+        <img src="images/berandajiwa/circle-3.png" alt="Circle Character" style="position: absolute; bottom: 0; right: 0; width: 100px; height: 100px;">
+        <img src="images/berandajiwa/triangle-1.png" alt="Triangle Character" style="position: absolute; bottom: 90px; right: 90px; width: 120px; height: 120px;">
+        <img src="images/berandajiwa/circle-2.png" alt="Circle Character" style="position: absolute; bottom: 150px; right: 5px; width: 80px; height: 80px;">
+      </div>
+    </div>
+  </section>-->
   <script src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=62efcfca9147fe0f785e50c6" type="text/javascript" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script>
   <!-- Bootstrap Bundle with Popper -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
