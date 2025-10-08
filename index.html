@@ -4,6 +4,8 @@
   <meta charset="utf-8">
   <title>Beranda Jiwa</title>
   <meta content="width=device-width, initial-scale=1" name="viewport">
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
   <link href="css/normalize.css" rel="stylesheet" type="text/css">
   <link href="css/webflow.css" rel="stylesheet" type="text/css">
   <link href="css/akademi-edukreator.webflow.css" rel="stylesheet" type="text/css">
@@ -40,18 +42,21 @@
   </div>
   <section class="hero_banner">
     <div class="hero-container">
-      <div class="div-block"><img src="images/main-logo.png" loading="lazy" width="260" sizes="(max-width: 479px) 100vw, 260px" alt="" srcset="images/main-logo.png 500w, images/main-logo.png 982w"></div>
+      <div class="div-block"><img src="images/berandajiwa/logo-berandajiwa.png" loading="lazy" width="260" sizes="(max-width: 479px) 100vw, 260px" alt="" srcset="images/berandajiwa/logo-berandajiwa.png 500w, images/main-logo.png 982w"></div>
       <div class="hero-wrapper-two">
         <!-- <h1 class="heading">Ayo belajar mengembangkan video edukasi kamu!</h1> -->
-        <p class="margin-bottom-24px">Empower doctors as trusted digital educators by provide tools, training, and 
+        <p class="margin-bottom-24px" style="color:#333;">Empower doctors as trusted digital educators by provide tools, training, and 
 a community for doctors to create health content that informs and inspires</p>
       </div>
       <div class="wrapper">
-        <!-- <a href="https://docs.google.com/forms/d/e/1FAIpQLSezxJ43O179pO2ODSNILNxsazu0PmMJ-uGhoZ7GImki8OZQSw/viewform?usp=sf_link" target="_blank" class="button_daftar w-button">Daftar</a> -->
+        <a href="#" target="_blank" class="button_daftar w-button">Daftar</a>
       </div>
       <div class="div-block-2">
         <!-- <div class="text-block">DIDUKUNG OLEH:</div> -->
-        <img style="margin-top:20px;" src="images/new-supported-1.png" loading="lazy" width="501" sizes="(max-width: 767px) 100vw, 501px" alt="">
+        <div style="margin-top:40px; display: flex; gap: 15px; align-items: center; justify-content: center;">
+          <img src="images/berandajiwa/logo-senyawa.png" alt="Senyawa Logo" class="logo-senyawa">
+          <img src="images/berandajiwa/logo-yt.png" alt="YouTube Logo" class="logo-yt">
+        </div>
       </div>
     </div>
   </section>
@@ -66,86 +71,69 @@ a community for doctors to create health content that informs and inspires</p>
       
       <div class="criteria-grid">
         <!-- Top Row -->
-        <div class="criteria-item criteria-top-left">
-          <div class="criteria-icon">
-            <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="30" cy="30" r="28" stroke="#333" stroke-width="2"/>
-              <path d="M30 15 L30 35 M20 25 L30 35 L40 25" stroke="#333" stroke-width="2" fill="none"/>
-            </svg>
+        <div class="criteria-row-top">
+          <div class="criteria-item criteria-top-left">
+            <div class="criteria-icon">
+              <img src="images/berandajiwa/icons/stethoscope.png" alt="Stethoscope Icon" width="60" height="60">
+            </div>
+            <h3 class="criteria-title"><strong>Licensed</strong> mental<br>health professional</h3>
           </div>
-          <h3 class="criteria-title"><strong>Licensed</strong> mental<br>health professional</h3>
-        </div>
 
-        <div class="criteria-item criteria-top-center">
-          <div class="criteria-icon">
-            <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="15" y="20" width="30" height="25" stroke="#333" stroke-width="2" fill="none"/>
-              <rect x="20" y="25" width="7" height="7" fill="#333"/>
-              <rect x="30" y="25" width="7" height="7" fill="#333"/>
-              <rect x="20" y="35" width="7" height="7" fill="#333"/>
-              <rect x="30" y="35" width="7" height="7" fill="#333"/>
-              <rect x="20" y="15" width="20" height="8" fill="#333"/>
-            </svg>
-          </div>
-          <h3 class="criteria-title"><strong>Actively practising</strong> in the<br>mental health field</h3>
-        </div>
+          <div class="criteria-item criteria-top-center">
+            <div class="criteria-icon">
+              <img src="images/berandajiwa/icons/hospital.png" alt="Hospital Icon" width="60" height="60">
 
-        <div class="criteria-item criteria-top-right">
-          <div class="criteria-icon">
-            <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="15" y="15" width="25" height="30" stroke="#333" stroke-width="2" fill="none"/>
-              <circle cx="47" cy="37" r="10" stroke="#333" stroke-width="2" fill="none"/>
-              <path d="M54 44 L58 48" stroke="#333" stroke-width="2"/>
-              <path d="M20 22 L35 22 M20 27 L35 27 M20 32 L30 32" stroke="#333" stroke-width="2"/>
-            </svg>
+            </div>
+            <h3 class="criteria-title"><strong>Actively practising</strong> in the<br>mental health field</h3>
           </div>
-          <h3 class="criteria-title">Commitment to <strong>evidence-based<br>communication</strong></h3>
+
+          <div class="criteria-item criteria-top-right">
+            <div class="criteria-icon">
+              <img src="images/berandajiwa/icons/evidence.png" alt="Evidence Icon" width="60" height="60">
+            </div>
+            <h3 class="criteria-title">Commitment to <strong>evidence-based<br>communication</strong></h3>
+          </div>
         </div>
 
         <!-- Bottom Row -->
-        <div class="criteria-item criteria-bottom-left">
-          <div class="criteria-icon">
-            <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="15" y="15" width="30" height="25" stroke="#333" stroke-width="2" fill="none"/>
-              <rect x="20" y="20" width="8" height="6" fill="#333"/>
-              <circle cx="35" cy="27" r="5" stroke="#333" stroke-width="2" fill="none"/>
-              <path d="M23 30 L23 35 L28 32 L28 35" stroke="#333" stroke-width="2" fill="none"/>
-            </svg>
+        <div class="criteria-row-bottom">
+          <div class="criteria-item criteria-bottom-left">
+            <div class="criteria-icon">
+              <img src="images/berandajiwa/icons/content-creation.png" alt="Evidence Icon" width="60" height="60">         
+            </div>
+            <h3 class="criteria-title">Interest in <strong>content creation</strong></h3>
           </div>
-          <h3 class="criteria-title">Interest in <strong>content creation</strong></h3>
-        </div>
 
-        <div class="criteria-item criteria-bottom-right">
-          <div class="criteria-icon">
-            <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="15" y="20" width="30" height="20" rx="3" fill="#000"/>
-              <path d="M27 27 L27 33 L33 30 Z" fill="#fff"/>
-            </svg>
+          <div class="criteria-item criteria-bottom-center">
+            <div class="criteria-icon">
+
+              <img src="images/berandajiwa/icons/youtube.png" alt="Evidence Icon" width="60" height="60">
+            </div>
+            <h3 class="criteria-title"><strong>Have a YouTube channel</strong>,<br>optional but preferred</h3>
           </div>
-          <h3 class="criteria-title"><strong>Have a YouTube channel</strong>,<br>optional but preferred</h3>
         </div>
       </div>
 
       <!-- Logos and Decorative Characters -->
       <!-- Top Left Logos -->
       <div class="top-left-logos">
-        <img src="berandajiwa/logo-senyawa.png" alt="Senyawa Logo" class="logo-senyawa">
-        <img src="berandajiwa/logo-yt.png" alt="YouTube Logo" class="logo-yt">
+        <img src="images/berandajiwa/logo-senyawa.png" alt="Senyawa Logo" class="logo-senyawa">
+        <img src="images/berandajiwa/logo-yt.png" alt="YouTube Logo" class="logo-yt">
       </div>
       
       <!-- Top Right Logo -->
       <div class="top-right-logo">
-        <img src="berandajiwa/logo-berandajiwa.png" alt="Beranda Jiwa Logo" class="logo-beranda">
+        <img src="images/berandajiwa/logo-berandajiwa.png" alt="Beranda Jiwa Logo" class="logo-beranda">
       </div>
       
       <!-- Bottom Left Character -->
       <div class="deco-char deco-left">
-        <img src="berandajiwa/triangle-2.png" alt="Triangle Character" class="triangle-char">
+        <img src="images/berandajiwa/triangle-2.png" alt="Triangle Character" class="triangle-char">
       </div>
       
       <!-- Bottom Right Character -->
       <div class="deco-char deco-right">
-        <img src="berandajiwa/box.png" alt="Box Character" class="box-char">
+        <img src="images/berandajiwa/box.png" alt="Box Character" class="box-char">
       </div>
     </div>
   </section>
@@ -162,16 +150,8 @@ a community for doctors to create health content that informs and inspires</p>
         <!-- Column 1 -->
         <div class="class-item">
           <div class="class-icon">
-            <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <circle cx="40" cy="25" r="8" stroke="#000" stroke-width="2"/>
-              <rect x="35" y="35" width="10" height="15" stroke="#000" stroke-width="2" fill="none"/>
-              <circle cx="25" cy="55" r="6" stroke="#000" stroke-width="2"/>
-              <circle cx="55" cy="55" r="6" stroke="#000" stroke-width="2"/>
-              <line x1="30" y1="55" x2="35" y2="50" stroke="#000" stroke-width="2"/>
-              <line x1="50" y1="55" x2="45" y2="50" stroke="#000" stroke-width="2"/>
-              <rect x="20" y="60" width="10" height="8" stroke="#000" stroke-width="2" fill="none"/>
-              <rect x="50" y="60" width="10" height="8" stroke="#000" stroke-width="2" fill="none"/>
-            </svg>
+            <img src="images/berandajiwa/icons/workshop.png" alt="Evidence Icon" width="60" height="60">
+
           </div>
           <h3 class="class-title">Personalized strategic<br>sessions on YouTube</h3>
           <div class="class-description">
@@ -182,15 +162,8 @@ a community for doctors to create health content that informs and inspires</p>
         <!-- Column 2 -->
         <div class="class-item">
           <div class="class-icon">
-            <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="25" y="20" width="30" height="35" rx="3" stroke="#000" stroke-width="2" fill="none"/>
-              <circle cx="40" cy="32" r="6" stroke="#000" stroke-width="2"/>
-              <path d="M32 45 Q40 50 48 45" stroke="#000" stroke-width="2" fill="none"/>
-              <path d="M35 15 L40 10 L45 15" stroke="#000" stroke-width="2" fill="none"/>
-              <line x1="38" y1="10" x2="42" y2="10" stroke="#000" stroke-width="2"/>
-              <line x1="30" y1="60" x2="20" y2="65" stroke="#000" stroke-width="2"/>
-              <line x1="50" y1="60" x2="60" y2="65" stroke="#000" stroke-width="2"/>
-            </svg>
+            <img src="images/berandajiwa/icons/story-telling.png" alt="Evidence Icon" width="60" height="60">
+
           </div>
           <h3 class="class-title">Encourage Ethical & Evidence-Based<br>Digital Storytelling</h3>
           <div class="class-description">
@@ -201,16 +174,8 @@ a community for doctors to create health content that informs and inspires</p>
         <!-- Column 3 -->
         <div class="class-item">
           <div class="class-icon">
-            <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <rect x="20" y="20" width="35" height="40" rx="3" stroke="#000" stroke-width="2" fill="none"/>
-              <line x1="28" y1="30" x2="28" y2="50" stroke="#000" stroke-width="2"/>
-              <line x1="35" y1="35" x2="35" y2="50" stroke="#000" stroke-width="2"/>
-              <line x1="42" y1="40" x2="42" y2="50" stroke="#000" stroke-width="2"/>
-              <line x1="25" y1="50" x2="50" y2="50" stroke="#000" stroke-width="2"/>
-              <circle cx="55" cy="35" r="12" stroke="#000" stroke-width="2" fill="none"/>
-              <circle cx="55" cy="35" r="8" stroke="#000" stroke-width="2" fill="none"/>
-              <path d="M63 43 L68 48" stroke="#000" stroke-width="2"/>
-            </svg>
+            <img src="images/berandajiwa/icons/data.png" alt="Data Icon" width="60" height="60">
+
           </div>
           <h3 class="class-title">Actionable Analytics and<br>Continuous Optimization</h3>
           <div class="class-description">
@@ -218,124 +183,272 @@ a community for doctors to create health content that informs and inspires</p>
           </div>
         </div>
       </div>
+
+      <!-- Logos -->
+      <!-- Top Left Logos -->
+      <div class="top-left-logos">
+        <img src="images/berandajiwa/logo-senyawa.png" alt="Senyawa Logo" class="logo-senyawa">
+        <img src="images/berandajiwa/logo-yt.png" alt="YouTube Logo" class="logo-yt">
+      </div>
+      
+      <!-- Top Right Logo -->
+      <div class="top-right-logo">
+        <img src="images/berandajiwa/logo-berandajiwa.png" alt="Beranda Jiwa Logo" class="logo-beranda">
+      </div>
     </div>
   </section>
 
   <!-- Program Timeline Section -->
   <section class="program-timeline">
     <div class="container">
-      <h2 class="timeline-heading">Program Timeline</h2>
+      <h2 class="timeline-main-heading">Program Timeline</h2>
       
-      <div class="timeline-wrapper">
-        <div class="timeline-content">
-          <!-- Top Row Items (Right to Left in order) -->
-          <div class="timeline-row timeline-row-top">
-            <div class="timeline-item">
-              <div class="timeline-icon">
-                <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M17 23 L25 17 L33 23 L30 23 L30 27 L20 27 L20 23 Z" stroke="#000" stroke-width="2" fill="none"/>
-                  <circle cx="20" cy="32" r="3" stroke="#000" stroke-width="2" fill="none"/>
-                  <circle cx="30" cy="32" r="3" stroke="#000" stroke-width="2" fill="none"/>
-                  <path d="M20 35 L20 40 M17 40 L23 40" stroke="#000" stroke-width="2"/>
-                  <path d="M30 35 L30 40 M27 40 L33 40" stroke="#000" stroke-width="2"/>
-                </svg>
-              </div>
-              <h3 class="timeline-title">Graduation</h3>
-              <p class="timeline-date">11 Nov</p>
-              <div class="timeline-dot"></div>
-            </div>
-
-            <div class="timeline-item">
-              <div class="timeline-icon">
-                <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <rect x="17" y="15" width="16" height="23" rx="2" stroke="#000" stroke-width="2" fill="none"/>
-                  <path d="M20 20 L30 20 M20 24 L30 24 M20 28 L27 28" stroke="#000" stroke-width="2"/>
-                  <circle cx="25" cy="8" r="4" stroke="#000" stroke-width="2" fill="none"/>
-                  <circle cx="25" cy="8" r="1.5" fill="#000"/>
-                </svg>
-              </div>
-              <h3 class="timeline-title">1st Online Class</h3>
-              <p class="timeline-date">23 Oct</p>
-              <div class="timeline-dot"></div>
-            </div>
-
-            <div class="timeline-item">
-              <div class="timeline-icon">
-                <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <rect x="13" y="10" width="24" height="30" rx="2" stroke="#000" stroke-width="2" fill="none"/>
-                  <path d="M17 16 L33 16 M17 21 L33 21 M17 26 L33 26" stroke="#000" stroke-width="2"/>
-                  <circle cx="34" cy="15" r="2.5" fill="#000"/>
-                  <path d="M31 13 L29 10 L31 8" stroke="#000" stroke-width="2" fill="none"/>
-                </svg>
-              </div>
-              <h3 class="timeline-title">Registration</h3>
-              <p class="timeline-date">25 Sept— 19 Oct</p>
-              <div class="timeline-dot"></div>
-            </div>
+      <div class="timeline-simple">
+        <!-- Timeline Item 1 -->
+        <div class="timeline-step">
+          <div class="timeline-icon-circle">
+            <img src="images/berandajiwa/icons/online-registration.png" alt="Registration" width="40" height="40">
           </div>
-
-          <!-- Timeline Line -->
-          <div class="timeline-line"></div>
-
-          <!-- Bottom Row Items (Left to Right in order) -->
-          <div class="timeline-row timeline-row-bottom">
-            <div class="timeline-item">
-              <div class="timeline-dot"></div>
-              <h3 class="timeline-title">Kick-Off</h3>
-              <p class="timeline-date">10 Oct</p>
-              <div class="timeline-icon">
-                <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M25 35 L25 20 M25 20 L21 24 M25 20 L29 24" stroke="#000" stroke-width="2"/>
-                  <circle cx="25" cy="16" r="3" fill="#000"/>
-                  <path d="M17 38 Q21 33 25 36 Q29 33 33 38" stroke="#000" stroke-width="2" fill="none"/>
-                  <path d="M15 42 L35 42" stroke="#000" stroke-width="2"/>
-                </svg>
-              </div>
-            </div>
-
-            <div class="timeline-item">
-              <div class="timeline-dot"></div>
-              <h3 class="timeline-title">2nd Online Class</h3>
-              <p class="timeline-date">30 Oct</p>
-              <div class="timeline-icon">
-                <svg width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <rect x="17" y="20" width="16" height="23" rx="2" stroke="#000" stroke-width="2" fill="none"/>
-                  <path d="M20 25 L30 25 M20 29 L30 29 M20 33 L27 33" stroke="#000" stroke-width="2"/>
-                  <circle cx="25" cy="13" r="4" stroke="#000" stroke-width="2" fill="none"/>
-                  <circle cx="25" cy="13" r="1.5" fill="#000"/>
-                </svg>
-              </div>
-            </div>
-          </div>
+          <h3 class="timeline-step-title">Registration</h3>
+          <p class="timeline-step-date">25 Sept—19 Oct</p>
         </div>
+
+        <!-- Timeline Item 2 -->
+        <div class="timeline-step">
+          <div class="timeline-icon-circle">
+            <img src="images/berandajiwa/icons/startup.png" alt="Kick-Off" width="40" height="40">
+          </div>
+          <h3 class="timeline-step-title">Kick-Off</h3>
+          <p class="timeline-step-date">16 Oct</p>
+        </div>
+
+        <!-- Timeline Item 3 -->
+        <div class="timeline-step">
+          <div class="timeline-icon-circle">
+            <img src="images/berandajiwa/icons/story-telling.png" alt="1st Online Class" width="40" height="40">
+          </div>
+          <h3 class="timeline-step-title">1st Online Class</h3>
+          <p class="timeline-step-date">23 Oct</p>
+        </div>
+
+        <!-- Timeline Item 4 -->
+        <div class="timeline-step">
+          <div class="timeline-icon-circle">
+            <img src="images/berandajiwa/icons/online-learning.png" alt="2nd Online Class" width="40" height="40">
+          </div>
+          <h3 class="timeline-step-title">2nd Online Class</h3>
+          <p class="timeline-step-date">30 Oct</p>
+        </div>
+
+        <!-- Timeline Item 5 -->
+        <div class="timeline-step">
+          <div class="timeline-icon-circle">
+            <img src="images/berandajiwa/icons/congratulation.png" alt="Graduation" width="40" height="40">
+          </div>
+          <h3 class="timeline-step-title">Graduation</h3>
+          <p class="timeline-step-date">11 Nov</p>
+        </div>
+      </div>
+
+      <!-- Logos -->
+      <div class="top-left-logos">
+        <img src="images/berandajiwa/logo-senyawa.png" alt="Senyawa Logo" class="logo-senyawa">
+        <img src="images/berandajiwa/logo-yt.png" alt="YouTube Logo" class="logo-yt">
+      </div>
+      
+      <div class="top-right-logo">
+        <img src="images/berandajiwa/logo-berandajiwa.png" alt="Beranda Jiwa Logo" class="logo-beranda">
       </div>
 
       <!-- Decorative Characters -->
       <div class="timeline-deco timeline-deco-left">
-        <svg width="150" height="150" viewBox="0 0 150 150">
-          <path d="M75 30 L40 70 L50 75 L45 90 L70 80 L75 95 L80 80 L105 90 L100 75 L110 70 Z" fill="#333"/>
-          <circle cx="60" cy="60" r="3" fill="#fff"/>
-          <circle cx="90" cy="60" r="3" fill="#fff"/>
-        </svg>
+        <img src="images/berandajiwa/triangle-2.png" alt="Triangle Character">
       </div>
+      
       <div class="timeline-deco timeline-deco-right">
-        <svg width="150" height="150" viewBox="0 0 150 150">
-          <circle cx="75" cy="75" r="40" fill="#ff0000"/>
-          <circle cx="65" cy="68" r="10" fill="#fff"/>
-          <circle cx="85" cy="68" r="10" fill="#fff"/>
-          <circle cx="65" cy="68" r="5" fill="#000"/>
-          <circle cx="85" cy="68" r="5" fill="#000"/>
-          <path d="M58 85 Q75 93 92 85" stroke="#fff" stroke-width="3" fill="none"/>
-        </svg>
+        <img src="images/berandajiwa/box.png" alt="Box Character">
       </div>
     </div>
   </section>
-  <div class="footer">
-    <div class="container-10 w-container"><img src="images/image_2022-08-08_204940050.png" loading="lazy" width="131" alt=""><img src="images/Website-Akademi-Edukreator-1.png" loading="lazy" width="262.5" sizes="(max-width: 479px) 100vw, 262.5px" alt="" srcset="images/Website-Akademi-Edukreator-1-p-500.png 500w, images/Website-Akademi-Edukreator-1-p-800.png 800w, images/Website-Akademi-Edukreator-1.png 855w">
-      <div class="text-block-6">© 2025 Beranda Jiwa. All Rights Reserved.</div>
+
+  <!-- Class Topics Section -->
+  <section class="class-topics">
+    <div class="container">
+      <h2 class="topics-heading">Class Topics</h2>
+
+      <div class="topics-list">
+        <!-- Topic 1: Kick-Off -->
+        <div class="topic-item">
+          <div class="topic-badge">
+            <h3 class="topic-badge-title">Kick-Off</h3>
+            <p class="topic-badge-date">10 Oct</p>
+          </div>
+          <div class="topic-content">
+            <ul class="topic-list">
+              <li>Program overview & digital health landscape</li>
+              <li>The role of doctors as trusted digital educators</li>
+              <li>Kickstart activity: first content planning sprint</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Topic 2: 1st Online Class -->
+        <div class="topic-item">
+          <div class="topic-badge">
+            <h3 class="topic-badge-title">1st<br>Online Class</h3>
+            <p class="topic-badge-date">23 Oct</p>
+          </div>
+          <div class="topic-content">
+            <ul class="topic-list">
+              <li>Content strategy for medical topics</li>
+              <li>Storytelling & simplifying complex info</li>
+              <li>Visual & video communication for doctors</li>
+              <li>YouTube optimization</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Topic 3: 2nd Online Class -->
+        <div class="topic-item">
+          <div class="topic-badge">
+            <h3 class="topic-badge-title">2nd<br>Online Class</h3>
+            <p class="topic-badge-date">30 Oct</p>
+          </div>
+          <div class="topic-content">
+            <ul class="topic-list">
+              <li>Responsible health communication</li>
+              <li>Building trust & growing a community</li>
+              <li>Dealing with misinformation & ethics</li>
+              <li>Hands-on production labs</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Logos -->
+      <div class="top-left-logos">
+        <img src="images/berandajiwa/logo-senyawa.png" alt="Senyawa Logo" class="logo-senyawa">
+        <img src="images/berandajiwa/logo-yt.png" alt="YouTube Logo" class="logo-yt">
+      </div>
+      
+      <div class="top-right-logo">
+        <img src="images/berandajiwa/logo-berandajiwa.png" alt="Beranda Jiwa Logo" class="logo-beranda">
+      </div>
     </div>
-  </div>
+  </section>
+
+  <!-- Graduation Section -->
+  <section class="graduation-section">
+    <div class="container">
+      <h2 class="graduation-heading">Graduation</h2>
+      <p class="graduation-date">11 November 2025</p>
+      <p class="graduation-location"><span class="location-icon">📍</span> Google Indonesia Office</p>
+
+      <div class="graduation-features">
+        <!-- Feature 1: Talk Sessions -->
+        <div class="graduation-feature">
+          <div class="graduation-icon">
+            <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="15" width="30" height="20" rx="2" stroke="#000" stroke-width="2" fill="none"/>
+              <line x1="15" y1="20" x2="35" y2="20" stroke="#000" stroke-width="2"/>
+              <line x1="15" y1="25" x2="30" y2="25" stroke="#000" stroke-width="2"/>
+              <line x1="15" y1="30" x2="35" y2="30" stroke="#000" stroke-width="2"/>
+              <circle cx="50" cy="15" r="6" stroke="#000" stroke-width="2" fill="none"/>
+              <path d="M47 12 L50 15 L47 18" stroke="#000" stroke-width="2" fill="none"/>
+            </svg>
+          </div>
+          <h3 class="graduation-feature-title">Talk Sessions</h3>
+          <p class="graduation-feature-desc">Creators will gain insights through keynotes and panels from YouTube, Senyawa+, and other key players</p>
+        </div>
+
+        <!-- Feature 2: Highlighting & Awards -->
+        <div class="graduation-feature">
+          <div class="graduation-icon">
+            <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="30" cy="20" r="10" stroke="#000" stroke-width="2" fill="none"/>
+              <path d="M20 25 L20 45 L30 40 L40 45 L40 25" stroke="#000" stroke-width="2" fill="none"/>
+              <path d="M25 20 L30 15 L35 20 L30 25 Z" fill="#000"/>
+            </svg>
+          </div>
+          <h3 class="graduation-feature-title">Highlighting & Awards</h3>
+          <p class="graduation-feature-desc">Showcasing the doctors' journey to emphasize their impact & recognizing outstanding their achievements</p>
+        </div>
+
+        <!-- Feature 3: Networking & Collaboration -->
+        <div class="graduation-feature">
+          <div class="graduation-icon">
+            <img src="images/berandajiwa/icons/collaboration.png" alt="Evidence Icon" width="60" height="60">
+
+          </div>
+          <h3 class="graduation-feature-title">Networking & Collaboration</h3>
+          <p class="graduation-feature-desc">The doctors will have the chance to network and explore collaborations with brands, partners, and fellow participants</p>
+        </div>
+      </div>
+
+      <!-- Logos -->
+      <div class="top-left-logos">
+        <img src="images/berandajiwa/logo-senyawa.png" alt="Senyawa Logo" class="logo-senyawa">
+        <img src="images/berandajiwa/logo-yt.png" alt="YouTube Logo" class="logo-yt">
+      </div>
+      
+      <div class="top-right-logo">
+        <img src="images/berandajiwa/logo-berandajiwa.png" alt="Beranda Jiwa Logo" class="logo-beranda">
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Information Section -->
+  <section class="contact-info">
+    <div class="container">
+      <!-- Logos -->
+      <div class="top-left-logos">
+        <img src="images/berandajiwa/logo-senyawa.png" alt="Senyawa Logo" class="logo-senyawa">
+        <img src="images/berandajiwa/logo-yt.png" alt="YouTube Logo" class="logo-yt">
+      </div>
+      
+      <div class="top-right-logo">
+        <img src="images/berandajiwa/logo-berandajiwa.png" alt="Beranda Jiwa Logo" class="logo-beranda">
+      </div>
+
+      <!-- Contact Content -->
+      <div class="contact-content">
+        <h2 class="contact-heading">For more information</h2>
+
+        <div class="contact-details">
+          <div class="contact-item">
+            <svg class="contact-icon-inline" width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="8" width="24" height="16" rx="2" stroke="#000" stroke-width="2" fill="none"/>
+              <path d="M4 10 L16 18 L28 10" stroke="#000" stroke-width="2" fill="none"/>
+            </svg>
+            <a href="mailto:neli@senyawa.plus" class="contact-link">neli@senyawa.plus</a>
+          </div>
+
+          <div class="contact-item">
+            <svg class="contact-icon-inline" width="24" height="24" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 8 Q8 8 8 10 L8 22 Q8 24 10 24 L22 24 Q24 24 24 22 L24 10 Q24 10 22 8 L10 8 Z" stroke="#000" stroke-width="2" fill="none"/>
+              <path d="M12 14 L20 14 M12 18 L18 18" stroke="#000" stroke-width="2"/>
+            </svg>
+            <a href="tel:08118331999" class="contact-link">0811-8331-999 (Neli)</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="copyright">
+        <p>Copyright by Senyawa+</p>
+      </div>
+
+      <!-- Decorative Characters -->
+      <div class="contact-deco contact-deco-right">
+        <img src="images/berandajiwa/circle-3.png" alt="Circle Character" style="position: absolute; bottom: 0; right: 0; width: 100px; height: 100px;">
+        <img src="images/berandajiwa/triangle-1.png" alt="Triangle Character" style="position: absolute; bottom: 90px; right: 90px; width: 120px; height: 120px;">
+        <img src="images/berandajiwa/circle-2.png" alt="Circle Character" style="position: absolute; bottom: 150px; right: 5px; width: 80px; height: 80px;">
+      </div>
+    </div>
+  </section>
   <script src="https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=62efcfca9147fe0f785e50c6" type="text/javascript" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script>
+  <!-- Bootstrap Bundle with Popper -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
   <script src="js/webflow.js" type="text/javascript"></script>
   <style>
 .item {display: inline-block;}
@@ -425,29 +538,23 @@ a community for doctors to create health content that informs and inspires</p>
 </script>
 
 <script>
-  // Import the functions you need from the SDKs you need
-    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js";
-    import { getAnalytics } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-analytics.js";
-    // TODO: Add SDKs for Firebase products that you want to use
-    // https://firebase.google.com/docs/web/setup#available-libraries
+ // Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
 
-    // Your web app's Firebase configuration
-    // For Firebase JS SDK v7.20.0 and later, measurementId is optional
-    const firebaseConfig = {
-      apiKey: "AIzaSyCuu8H9O-3cVnufn8HxXG7uFJ3UEjNZ-Xk",
-      authDomain: "akademi-edukreator.firebaseapp.com",
-      projectId: "akademi-edukreator",
-      storageBucket: "akademi-edukreator.firebasestorage.app",
-      messagingSenderId: "40672872221",
-      appId: "1:40672872221:web:bf24fe1a91c77504d643f4",
-      measurementId: "G-QCFK1S0VKV"
-    };
+// Your web app's Firebase configuration
+const firebaseConfig = {
+  apiKey: "AIzaSyAeEkg1LerTVZRmSOrHcbxIdFzxh4zihTY",
+  authDomain: "berandajiwa-website.firebaseapp.com",
+  projectId: "berandajiwa-website",
+  storageBucket: "berandajiwa-website.firebasestorage.app",
+  messagingSenderId: "295851481607",
+  appId: "1:295851481607:web:ebd5e67bdf486f323068a2"
+};
 
-    // Initialize Firebase
-    const app = initializeApp(firebaseConfig);
-    const analytics = getAnalytics(app);
-
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
 </script>
 </body>
 </html>
-                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  
