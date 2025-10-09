@@ -187,3 +187,37 @@
     font-size: 13px;
   }
 }
+
+/* ========================================
+   STANDARDIZE home-1.png BACKGROUND
+   Ensures the decorative background sits at the bottom
+   with consistent visual height across sections
+   ======================================== */
+.hero_banner,
+.selection-criteria,
+.program-timeline,
+.graduation-section {
+  background-image: url('../images/home-1.png') !important;
+  background-position: center bottom !important; /* anchor to bottom */
+  background-repeat: no-repeat !important;       /* single image */
+  background-size: 100% auto !important;         /* full width, keep aspect ratio */
+  background-attachment: scroll !important;
+}
+
+@media (max-width: 991px) {
+  .hero_banner,
+  .selection-criteria,
+  .program-timeline,
+  .graduation-section {
+    background-size: 100% auto !important;
+  }
+}
+
+@media (max-width: 479px) {
+  .hero_banner,
+  .selection-criteria,
+  .program-timeline,
+  .graduation-section {
+    background-size: 100% auto !important;
+  }
+}

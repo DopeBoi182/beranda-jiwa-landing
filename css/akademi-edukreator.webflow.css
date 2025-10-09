@@ -2326,7 +2326,7 @@
 .criteria-row-bottom {
   display: flex;
   justify-content: center;
-  gap: 80px;
+  gap: 125px;
   flex-wrap: wrap;
 }
 
